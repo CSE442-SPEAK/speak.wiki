@@ -1,7 +1,6 @@
-Authentication - Katie (assigned)
+# Team Roles
 
-Frontend Design and Implementation - Wendy (assigned)
-
-Account Backend - Heeba (assigned)
-
-Petition Backend - Doris (assigned)
+* Authentication of users as UB students will be handled by Katie
+* Frontend will be handled by Wendy
+* The account backend will be taken care of by Heeba
+* The petition backend will be handled by Doris
