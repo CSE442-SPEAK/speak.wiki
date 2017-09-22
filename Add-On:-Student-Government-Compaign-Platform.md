@@ -4,4 +4,4 @@ Give candidates a centralized location to post information about their campaigns
 
 ## User Story
 
-User is able to seek a more centralized area of campaigning for their student government campaigns. Users are able to link relevant information.
+The user is able to seek a more centralized area of campaigning for their student government campaign. The user is also able to link relevant information.
