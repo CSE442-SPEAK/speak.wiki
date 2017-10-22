@@ -2,17 +2,17 @@
 Please refer to the `Pages` menu to learn more about our MVP and assorted add-on features. 
 Interested in contributing? Check out the `On Boarding` page.
 ***
-## Table of Contents
-`Team`
+### Table of Contents
+**Team**
 * [Roles](https://github.com/CSE442-SPEAK/speak/wiki/Roles)
 
-`On Boarding`
+**On Boarding**
 * [Instructions](https://github.com/CSE442-SPEAK/speak/wiki/On-Boarding)
 
-`MVP` 
+**MVP** 
 * [User Stories](https://github.com/CSE442-SPEAK/speak/wiki/MVP-User-Stories)
 
-`Add-On Features`
+**Add-On Features**
 * [Email Notifications](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Email-Notifications)
 * [Integration of Social Media](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Integration-of-Social-Media)
 * [Letter Writing Campaign](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Letter-Writing-Campaign)
