@@ -12,9 +12,11 @@ Interested in contributing? Check out the `On Boarding` page.
 **MVP** 
 * [User Stories](https://github.com/CSE442-SPEAK/speak/wiki/MVP-User-Stories)
 
-**Add-On Features**
-* [Email Notifications](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Email-Notifications)
+**Add-On Feature**
 * [Integration of Social Media](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Integration-of-Social-Media)
+
+**Future Add-On Features**
+* [Email Notifications](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Email-Notifications)
 * [Letter Writing Campaign](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Letter-Writing-Campaign)
 * [Multimedia Petition Descriptions](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Multimedia-Petition-Descriptions)
 * [Record Signature History](https://github.com/CSE442-SPEAK/speak/wiki/Add-On:-Record-Signature-History)
