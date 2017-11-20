@@ -7,7 +7,8 @@ Interested in contributing? Check out the `On Boarding` page.
 * [Roles](https://github.com/CSE442-SPEAK/speak/wiki/Roles)
 
 **On Boarding**
-* [Instructions](https://github.com/CSE442-SPEAK/speak/wiki/On-Boarding)
+* [Contributing Instructions](https://github.com/CSE442-SPEAK/speak/wiki/On-Boarding)
+* [Technical Documentation]()
 
 **MVP** 
 * [User Stories](https://github.com/CSE442-SPEAK/speak/wiki/MVP-User-Stories)
